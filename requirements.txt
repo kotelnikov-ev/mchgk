@@ -1,0 +1,8 @@
+ipython
+matplotlib
+numpy
+openai>=1.0
+pandas
+pymorphy3
+razdel
+statsmodels

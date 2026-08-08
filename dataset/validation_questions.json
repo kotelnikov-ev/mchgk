@@ -1,0 +1,92 @@
+[
+  {
+    "id": 17,
+    "package": "Школьная лига Евразии. II тур - Вопросы и ответы Что? Где? Когда?, база вопросов ЧГК",
+    "package_id": "2216",
+    "question_number": 2,
+    "human_success": "77/127",
+    "human_success_rate": "61%",
+    "year": 2025,
+    "question_url": "https://iqga.me/base/2217/13909/"
+  },
+  {
+    "id": 42,
+    "package": "12 граней-2024. Вторая игра (18+) - Вопросы и ответы Что? Где? Когда?, база вопросов ЧГК",
+    "package_id": "2193",
+    "question_number": 25,
+    "human_success": "30/52",
+    "human_success_rate": "58%",
+    "year": 2025,
+    "question_url": "https://iqga.me/base/2196/13731/"
+  },
+  {
+    "id": 43,
+    "package": "12 граней-2024. Вторая игра (18+) - Вопросы и ответы Что? Где? Когда?, база вопросов ЧГК",
+    "package_id": "2193",
+    "question_number": 30,
+    "human_success": "49/52",
+    "human_success_rate": "94%",
+    "year": 2025,
+    "question_url": "https://iqga.me/base/2197/13736/"
+  },
+  {
+    "id": 60,
+    "package": "Школьная лига Евразии. V тур  - Вопросы и ответы Что? Где? Когда?, база вопросов ЧГК",
+    "package_id": "2178",
+    "question_number": 1,
+    "human_success": "196/1214",
+    "human_success_rate": "16%",
+    "year": 2025,
+    "question_url": "https://iqga.me/base/2179/13580/"
+  },
+  {
+    "id": 66,
+    "package": "«12 граней-2024». Третья игра. - Вопросы и ответы Что? Где? Когда?, база вопросов ЧГК",
+    "package_id": "2169",
+    "question_number": 18,
+    "human_success": "26/52",
+    "human_success_rate": "50%",
+    "year": 2025,
+    "question_url": "https://iqga.me/base/2171/13518/"
+  },
+  {
+    "id": 68,
+    "package": "«12 граней-2024». Третья игра. - Вопросы и ответы Что? Где? Когда?, база вопросов ЧГК",
+    "package_id": "2169",
+    "question_number": 36,
+    "human_success": "34/52",
+    "human_success_rate": "65%",
+    "year": 2025,
+    "question_url": "https://iqga.me/base/2173/13537/"
+  },
+  {
+    "id": 71,
+    "package": "Школьная лига Евразии. IV тур - Вопросы и ответы Что? Где? Когда?, база вопросов ЧГК",
+    "package_id": "2156",
+    "question_number": 27,
+    "human_success": "244/1364",
+    "human_success_rate": "18%",
+    "year": 2025,
+    "question_url": "https://iqga.me/base/2159/13374/"
+  },
+  {
+    "id": 77,
+    "package": "Кубок Бесконечности: Этап III. Камень Пространства - Вопросы и ответы Что? Где? Когда?, база вопросов ЧГК",
+    "package_id": "2163",
+    "question_number": 27,
+    "human_success": "184/246",
+    "human_success_rate": "75%",
+    "year": 2025,
+    "question_url": "https://iqga.me/base/2165/13450/"
+  },
+  {
+    "id": 82,
+    "package": "Лига вузов. IV тур - Вопросы и ответы Что? Где? Когда?, база вопросов ЧГК",
+    "package_id": "2148",
+    "question_number": 29,
+    "human_success": "45/390",
+    "human_success_rate": "12%",
+    "year": 2025,
+    "question_url": "https://iqga.me/base/2151/13302/"
+  }
+]
